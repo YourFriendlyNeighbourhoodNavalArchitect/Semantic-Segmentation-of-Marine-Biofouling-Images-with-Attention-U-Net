@@ -9,11 +9,11 @@ public sealed class MainForm : Form
         ".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"
     };
 
-    private readonly TextBox inputFolderTextBox = new() { Width = 400, ReadOnly = true, Anchor = AnchorStyles.Left | AnchorStyles.Right };
-    private readonly TextBox modelPathTextBox = new() { Width = 400, ReadOnly = true, Anchor = AnchorStyles.Left | AnchorStyles.Right };
+    private readonly TextBox inputFolderTextBox = new() { Width = 400, ReadOnly = true };
+    private readonly TextBox modelPathTextBox = new() { Width = 400, ReadOnly = true };
     private readonly Button selectInputFolderButton = new() { Text = "Select Input Folder", AutoSize = true, Anchor = AnchorStyles.Left | AnchorStyles.Right };
     private readonly Button selectModelButton = new() { Text = "Select Model", AutoSize = true, Anchor = AnchorStyles.Left | AnchorStyles.Right };
-    private readonly Button startButton = new() { Text = "Start", AutoSize = true, Anchor = AnchorStyles.None, Enabled = false };
+    private readonly Button startButton = new() { Text = "Start", Anchor = AnchorStyles.None, Enabled = false };
     private readonly ProgressBar progressBar = new() { Height = 6, Anchor = AnchorStyles.Left | AnchorStyles.Right };
     private CancellationTokenSource? cancellation;
 

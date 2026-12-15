@@ -38,7 +38,7 @@ internal sealed class Segmenter : IDisposable
         using Mat image = Cv2.ImDecode(File.ReadAllBytes(imagePath), ImreadModes.Color | ImreadModes.IgnoreOrientation);
         if (image.Empty())
         {
-            throw new InvalidDataException("Failed to decode the image.");
+            throw new InvalidDataException();
         }
 
         using Mat mask = Predict(image);
